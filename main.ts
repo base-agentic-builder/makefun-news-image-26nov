@@ -1,7 +1,10 @@
 import { copyFileSync, mkdirSync } from "fs";
 import { join } from "path";
 
-// Simple entry: copy the pre-built summary image for 26 Nov 2026 world news
+/**
+ * make.fun news-image-20261126 entry
+ * Copies the 26 Nov 2026 world-news summary image to the grader output path.
+ */
 const outDir = process.env.OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });
 copyFileSync(join(__dirname, "entry.png"), join(outDir, "entry.png"));
